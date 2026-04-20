@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Backend — Ajitesh K</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.domain-hero{background:linear-gradient(135deg,rgba(239,159,39,.05) 0%,transparent 60%);border-bottom:.5px solid var(--border)}
+.arch-flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2rem;font-family:var(--mono);font-size:12px}
+.arch-node{background:var(--surface2);border:.5px solid var(--border);border-radius:8px;padding:8px 14px;color:var(--text)}
+.arch-arrow{color:var(--muted)}
+.code-block{background:var(--surface2);border:.5px solid var(--border);border-radius:10px;padding:1.25rem;font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.9;margin-bottom:1.5rem;overflow-x:auto}
+.code-block .kw{color:var(--accent3)}
+.code-block .str{color:var(--accent2)}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">{ ajitesh.k }</a>
+  <ul class="nav-links">
+    <li><a href="index.html">home</a></li>
+    <li><a href="about.html">about</a></li>
+    <li><a href="projects.html">projects</a></li>
+    <li><a href="ai-ml.html">ai / ml</a></li>
+    <li><a href="backend.html" class="active">backend</a></li>
+    <li><a href="gamedev.html">game dev</a></li>
+    <li><a href="blockchain.html">blockchain</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+</nav>
+
+<div class="page domain-hero">
+  <div class="page-header fade-1">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:1rem">
+      <span style="font-size:2rem">⚙️</span>
+      <span class="pill pill-back">Backend Dev</span>
+    </div>
+    <h1>Systems that <span style="color:var(--accent3)">scale.</span></h1>
+    <p>APIs, distributed workers, job queues, and containerized services — the infrastructure that keeps everything running.</p>
+  </div>
+</div>
+
+<div class="page">
+  <div class="main">
+
+    <div class="section-label fade-2">// stack</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:3rem" class="fade-2">
+      <span class="tag">Go</span><span class="tag">Python</span><span class="tag">JavaScript</span>
+      <span class="tag">Redis</span><span class="tag">Docker</span><span class="tag">Docker Compose</span>
+      <span class="tag">REST API</span><span class="tag">Worker queues</span><span class="tag">Flask</span>
+    </div>
+
+    <div class="section-label fade-3">// featured project</div>
+    <div class="highlight-card fade-3" style="border:.5px solid rgba(239,159,39,.3)">
+      <div>
+        <span class="highlight-tag" style="color:var(--accent3);background:rgba(239,159,39,.1);border:.5px solid rgba(239,159,39,.25)">distributed systems</span>
+        <div class="highlight-title">⚙️ Go Redis Job Queue System</div>
+        <div class="highlight-desc" style="margin-bottom:1.5rem">
+          A production-grade distributed background job processing system. The API server accepts jobs
+          via REST endpoints, pushes them into Redis queues, and dedicated worker goroutines
+          consume and process them asynchronously. Includes retry logic on failure, real-time job
+          status polling, and a clean Worker + API separation. Fully containerized — spin up the
+          entire stack with a single <code style="color:var(--accent3)">docker compose up --build</code>.
+        </div>
+
+        <div style="margin-bottom:1.5rem">
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:.75rem">architecture</div>
+          <div class="arch-flow">
+            <div class="arch-node">POST /job</div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node">API server</div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node">Redis queue</div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node">Worker goroutines</div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node">GET /job/:id</div>
+          </div>
+        </div>
+
+        <div style="margin-bottom:1.5rem">
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:.75rem">project structure</div>
+          <div class="code-block">
+<span class="kw">cmd/</span><br/>
+&nbsp;&nbsp;<span class="str">api/</span>&nbsp;&nbsp;&nbsp;— HTTP server &amp; routes<br/>
+&nbsp;&nbsp;<span class="str">worker/</span> — queue consumers<br/>
+<span class="kw">internal/</span><br/>
+&nbsp;&nbsp;<span class="str">handlers/</span>&nbsp;— request handlers<br/>
+&nbsp;&nbsp;<span class="str">models/</span>&nbsp;&nbsp;— job structs<br/>
+&nbsp;&nbsp;<span class="str">queue/</span>&nbsp;&nbsp;&nbsp;— Redis queue logic<br/>
+&nbsp;&nbsp;<span class="str">redis/</span>&nbsp;&nbsp;&nbsp;— client setup<br/>
+<span class="kw">Dockerfile</span>&nbsp;+ <span class="kw">docker-compose.yml</span>
+          </div>
+        </div>
+
+        <div class="card-stack" style="margin-bottom:1.25rem">
+          <span class="tag">Go</span><span class="tag">Redis</span><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">REST</span>
+        </div>
+        <div style="display:flex;gap:12px">
+          <a href="https://github.com/Ajiteshk07/go-redis-job-system" target="_blank" class="btn btn-fill" style="font-size:11px;padding:9px 20px;background:var(--accent3);color:#000">github →</a>
+        </div>
+      </div>
+      <div class="metric-grid">
+        <div class="metric"><span class="metric-val" style="color:var(--accent3)">Go</span><span class="metric-lbl">language</span></div>
+        <div class="metric"><span class="metric-val" style="color:var(--accent3)">Redis</span><span class="metric-lbl">queue backend</span></div>
+        <div class="metric"><span class="metric-val" style="color:var(--accent3)">Docker</span><span class="metric-lbl">containerized</span></div>
+      </div>
+    </div>
+
+    <div class="section-label fade-4">// all backend projects</div>
+    <div class="projects-grid fade-4">
+      <div class="project-card" style="border-color:rgba(239,159,39,.2)">
+        <div class="card-header"><div class="card-icon">⚙️</div><span class="pill pill-back" style="font-size:10px;padding:3px 10px;">Backend</span></div>
+        <div class="card-title">Go Redis Job Queue System</div>
+        <div class="card-desc">Distributed background job processing with Go workers, Redis queues, retry logic, and Docker Compose setup. REST API for job submission and status checks.</div>
+        <div class="card-stack"><span class="tag">Go</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/go-redis-job-system" target="_blank">github →</a>
+        </div>
+      </div>
+      <div class="project-card" style="border-color:rgba(239,159,39,.2)">
+        <div class="card-header"><div class="card-icon">🌐</div><span class="pill pill-back" style="font-size:10px;padding:3px 10px;">Backend</span></div>
+        <div class="card-title">Disaster Detection Flask API</div>
+        <div class="card-desc">Flask web server powering the satellite disaster detection model — accepts image uploads, runs inference with the trained U-Net model, and returns change maps.</div>
+        <div class="card-stack"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">TensorFlow</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/capstone" target="_blank">github →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Ajitesh K</span>
+  <div style="display:flex;gap:1.5rem"><a href="https://github.com/Ajiteshk07" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+</footer>
+</body>
+</html>

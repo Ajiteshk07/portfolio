@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Projects — Ajitesh K</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">{ ajitesh.k }</a>
+  <ul class="nav-links">
+    <li><a href="index.html">home</a></li>
+    <li><a href="about.html">about</a></li>
+    <li><a href="projects.html" class="active">projects</a></li>
+    <li><a href="ai-ml.html">ai / ml</a></li>
+    <li><a href="backend.html">backend</a></li>
+    <li><a href="gamedev.html">game dev</a></li>
+    <li><a href="blockchain.html">blockchain</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="page-header fade-1">
+    <h1>All projects.</h1>
+    <p>Everything I've shipped — filter by domain or browse them all.</p>
+  </div>
+
+  <div class="main">
+    <div class="filter-bar fade-2">
+      <button class="filter-btn on" onclick="filter('all',this)">all</button>
+      <button class="filter-btn" onclick="filter('ml',this)">ML / Deep Learning</button>
+      <button class="filter-btn" onclick="filter('ai',this)">AI / Computer Vision</button>
+      <button class="filter-btn" onclick="filter('back',this)">backend</button>
+      <button class="filter-btn" onclick="filter('bc',this)">blockchain</button>
+      <button class="filter-btn" onclick="filter('game',this)">game dev</button>
+    </div>
+
+    <div class="projects-grid" id="grid">
+
+      <!-- CAPSTONE — ML -->
+      <div class="project-card" data-domain="ml" style="border-color:rgba(29,158,117,.2)">
+        <div class="card-header"><div class="card-icon">🛰️</div><span class="pill pill-ml" style="font-size:10px;padding:3px 10px;">ML</span></div>
+        <div class="card-title">Satellite Disaster Change Detection</div>
+        <div class="card-desc">Custom U-Net with ASPP bottleneck and dual-attention mechanisms for pixel-level change detection in multi-temporal satellite images. Trained on disaster datasets, achieves 96.49% accuracy with only 0.17% false alarms.</div>
+        <div class="card-stack"><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">U-Net</span><span class="tag">ASPP</span><span class="tag">OpenCV</span><span class="tag">Python</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/capstone" target="_blank">github →</a>
+          <a class="card-link" href="ai-ml.html">details →</a>
+        </div>
+      </div>
+
+      <!-- GESTURE CONTROL — AI -->
+      <div class="project-card" data-domain="ai" style="border-color:rgba(127,119,221,.2)">
+        <div class="card-header"><div class="card-icon">✋</div><span class="pill pill-ai" style="font-size:10px;padding:3px 10px;">AI</span></div>
+        <div class="card-title">Gesture Control PC</div>
+        <div class="card-desc">Real-time hand gesture recognition using webcam input to control PC functions — media, volume, mouse — without any hardware. Collects custom gesture data, trains a classifier, and runs live detection.</div>
+        <div class="card-stack"><span class="tag">Python</span><span class="tag">MediaPipe</span><span class="tag">OpenCV</span><span class="tag">scikit-learn</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/gesture-control-pc" target="_blank">github →</a>
+          <a class="card-link" href="ai-ml.html">details →</a>
+        </div>
+      </div>
+
+      <!-- GO REDIS — BACKEND -->
+      <div class="project-card" data-domain="back" style="border-color:rgba(239,159,39,.2)">
+        <div class="card-header"><div class="card-icon">⚙️</div><span class="pill pill-back" style="font-size:10px;padding:3px 10px;">Backend</span></div>
+        <div class="card-title">Go Redis Job Queue System</div>
+        <div class="card-desc">Production-grade distributed background job processing system. Workers pull from Redis queues, retry on failure, and report real-time status via a REST API. Fully containerized with Docker Compose.</div>
+        <div class="card-stack"><span class="tag">Go</span><span class="tag">Redis</span><span class="tag">Docker</span><span class="tag">REST API</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/go-redis-job-system" target="_blank">github →</a>
+          <a class="card-link" href="backend.html">details →</a>
+        </div>
+      </div>
+
+      <!-- BLOCKCHAIN FRONTEND — BLOCKCHAIN -->
+      <div class="project-card" data-domain="bc" style="border-color:rgba(55,138,221,.2)">
+        <div class="card-header"><div class="card-icon">🥛</div><span class="pill pill-bc" style="font-size:10px;padding:3px 10px;">Blockchain</span></div>
+        <div class="card-title">Milk Traceability System</div>
+        <div class="card-desc">Blockchain-powered supply chain platform for tracking milk from farm to consumer. Smart contracts record each handoff, and a React frontend lets consumers scan and verify authenticity on-chain.</div>
+        <div class="card-stack"><span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">React</span><span class="tag">ethers.js</span><span class="tag">JavaScript</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/blockchain_frontend" target="_blank">github →</a>
+          <a class="card-link" href="blockchain.html">details →</a>
+        </div>
+      </div>
+
+      <!-- DICE GAME — GAME DEV -->
+      <div class="project-card" data-domain="game" style="border-color:rgba(212,83,126,.2)">
+        <div class="card-header"><div class="card-icon">🎲</div><span class="pill pill-game" style="font-size:10px;padding:3px 10px;">Game Dev</span></div>
+        <div class="card-title">Assignment Dice</div>
+        <div class="card-desc">A Unity-based dice assignment game built with C# — explores physics simulation, game mechanics design, and turn-based logic in a polished 3D environment.</div>
+        <div class="card-stack"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">3D Physics</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/AssigmentDice" target="_blank">github →</a>
+          <a class="card-link" href="gamedev.html">details →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Ajitesh K</span>
+  <div style="display:flex;gap:1.5rem"><a href="https://github.com/Ajiteshk07" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<script>
+function filter(domain, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.project-card').forEach(card => {
+    card.style.display = (domain === 'all' || card.dataset.domain === domain) ? 'flex' : 'none';
+  });
+}
+</script>
+</body>
+</html>

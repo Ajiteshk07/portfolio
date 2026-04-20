@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Contact — Ajitesh K</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.avail-badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--accent2);background:rgba(29,158,117,.08);border:.5px solid rgba(29,158,117,.25);border-radius:100px;padding:6px 16px;margin-bottom:2rem}
+.opp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:3rem}
+.opp-card{background:var(--surface);border:.5px solid var(--border);border-radius:10px;padding:1rem;text-align:center;transition:border-color .2s}
+.opp-card:hover{border-color:var(--border-h)}
+.opp-icon{font-size:1.5rem;margin-bottom:.5rem}
+.opp-title{font-size:13px;font-weight:600;margin-bottom:3px}
+.opp-sub{font-family:var(--mono);font-size:11px;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">{ ajitesh.k }</a>
+  <ul class="nav-links">
+    <li><a href="index.html">home</a></li>
+    <li><a href="about.html">about</a></li>
+    <li><a href="projects.html">projects</a></li>
+    <li><a href="ai-ml.html">ai / ml</a></li>
+    <li><a href="backend.html">backend</a></li>
+    <li><a href="gamedev.html">game dev</a></li>
+    <li><a href="blockchain.html">blockchain</a></li>
+    <li><a href="contact.html" class="active">contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="page-header fade-1">
+    <div class="avail-badge"><span class="eyebrow-dot" style="width:6px;height:6px;border-radius:50%;background:var(--accent2);animation:pulse 2s infinite;display:inline-block"></span>open to opportunities</div>
+    <h1>Let's build something.</h1>
+    <p>Open to full-time roles, internships, freelance projects, and collaborations. I reply within 24 hours.</p>
+  </div>
+
+  <div class="main">
+    <div class="section-label fade-2">// i'm open to</div>
+    <div class="opp-grid fade-2">
+      <div class="opp-card"><div class="opp-icon">💼</div><div class="opp-title">Full-time role</div><div class="opp-sub">SWE · ML Engineer · Backend</div></div>
+      <div class="opp-card"><div class="opp-icon">🎓</div><div class="opp-title">Internship</div><div class="opp-sub">any domain · remote / hybrid</div></div>
+      <div class="opp-card"><div class="opp-icon">🤝</div><div class="opp-title">Freelance</div><div class="opp-sub">project-based work</div></div>
+      <div class="opp-card"><div class="opp-icon">🚀</div><div class="opp-title">Collaboration</div><div class="opp-sub">open source · side projects</div></div>
+    </div>
+
+    <div class="section-label fade-3">// get in touch</div>
+    <div class="contact-grid fade-3">
+      <div class="contact-info">
+        <h2>Say hello.</h2>
+        <p>Whether you have a role in mind, a project to build, or just want to connect — I'm always up for a conversation about interesting technical problems.</p>
+
+        <div class="section-label" style="margin-bottom:1rem">// find me</div>
+        <div class="social-list">
+          <a class="social-item" href="https://github.com/Ajiteshk07" target="_blank">
+            <span class="s-dot" style="background:var(--text)"></span>github.com/Ajiteshk07
+          </a>
+          <a class="social-item" href="#">
+            <span class="s-dot" style="background:var(--accent5)"></span>linkedin.com/in/ajiteshk — add your link
+          </a>
+          <a class="social-item" href="#">
+            <span class="s-dot" style="background:var(--accent2)"></span>your@email.com — add your email
+          </a>
+        </div>
+
+        <div style="margin-top:2rem;font-family:var(--mono);font-size:12px;color:var(--muted);line-height:2">
+          <div>📍 India</div>
+          <div>🌍 Remote-friendly</div>
+          <div>⏱️ Replies within 24h</div>
+        </div>
+      </div>
+
+      <div>
+        <form class="form" id="cform" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="field"><label>name</label><input type="text" placeholder="Your name" required/></div>
+            <div class="field"><label>email</label><input type="email" placeholder="you@company.com" required/></div>
+          </div>
+          <div class="field"><label>subject</label><input type="text" placeholder="Job opportunity / project / collab..." required/></div>
+          <div class="field"><label>message</label><textarea placeholder="Tell me about the role or what you'd like to build..." required></textarea></div>
+          <button type="submit" class="form-submit">send message →</button>
+        </form>
+        <div class="form-success" id="success">✓ Sent! I'll reply within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Ajitesh K</span>
+  <div style="display:flex;gap:1.5rem"><a href="https://github.com/Ajiteshk07" target="_blank">GitHub</a></div>
+</footer>
+
+<script>
+function handleSubmit(e){
+  e.preventDefault();
+  document.getElementById('cform').style.display='none';
+  document.getElementById('success').style.display='block';
+}
+</script>
+</body>
+</html>

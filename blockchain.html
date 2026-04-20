@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Blockchain — Ajitesh K</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.domain-hero{background:linear-gradient(135deg,rgba(55,138,221,.05) 0%,transparent 60%);border-bottom:.5px solid var(--border)}
+.chain-badge{background:var(--surface);border:.5px solid var(--border);border-radius:8px;padding:10px 16px;font-family:var(--mono);font-size:12px;color:var(--text);display:inline-flex;align-items:center;gap:8px;margin-right:8px;margin-bottom:8px}
+.flow-step{display:flex;gap:1rem;padding:1rem 0;border-bottom:.5px solid var(--border);align-items:flex-start}
+.flow-step:last-child{border-bottom:none}
+.flow-num{font-family:var(--mono);font-size:11px;color:var(--accent5);background:rgba(55,138,221,.1);border:.5px solid rgba(55,138,221,.2);border-radius:6px;padding:4px 10px;white-space:nowrap;margin-top:2px}
+.flow-text{font-family:var(--mono);font-size:13px;color:var(--muted);line-height:1.8}
+.flow-title{font-weight:500;color:var(--text);margin-bottom:3px;font-family:var(--display);font-size:14px}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">{ ajitesh.k }</a>
+  <ul class="nav-links">
+    <li><a href="index.html">home</a></li>
+    <li><a href="about.html">about</a></li>
+    <li><a href="projects.html">projects</a></li>
+    <li><a href="ai-ml.html">ai / ml</a></li>
+    <li><a href="backend.html">backend</a></li>
+    <li><a href="gamedev.html">game dev</a></li>
+    <li><a href="blockchain.html" class="active">blockchain</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+</nav>
+
+<div class="page domain-hero">
+  <div class="page-header fade-1">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:1rem">
+      <span style="font-size:2rem">🔗</span>
+      <span class="pill pill-bc">Blockchain / Web3</span>
+    </div>
+    <h1>Trustless by <span style="color:var(--accent5)">design.</span></h1>
+    <p>Smart contracts, supply chain traceability, and full-stack Web3 apps — building on-chain logic that's transparent and verifiable.</p>
+  </div>
+</div>
+
+<div class="page">
+  <div class="main">
+
+    <div class="section-label fade-2">// tools & chains</div>
+    <div style="margin-bottom:3rem" class="fade-2">
+      <div class="chain-badge">⬡ Ethereum</div>
+      <div class="chain-badge">◆ Polygon (testnet)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem">
+        <span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">ethers.js</span>
+        <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span>
+        <span class="tag">Ignition modules</span>
+      </div>
+    </div>
+
+    <div class="section-label fade-3">// featured project</div>
+    <div class="highlight-card fade-3" style="border:.5px solid rgba(55,138,221,.3)">
+      <div>
+        <span class="highlight-tag" style="color:var(--accent5);background:rgba(55,138,221,.1);border:.5px solid rgba(55,138,221,.25)">supply chain dApp</span>
+        <div class="highlight-title">🥛 Milk Traceability System</div>
+        <div class="highlight-desc" style="margin-bottom:1.5rem">
+          A blockchain-powered supply chain platform that tracks milk from farm to consumer.
+          Each stage — farm collection, processing, distribution, retail — is recorded as an on-chain
+          transaction via Solidity smart contracts. The React + ethers.js frontend lets consumers
+          verify the full journey of their product by querying the contract state. Built with Hardhat
+          for testing and Ignition for deployments.
+        </div>
+
+        <div style="margin-bottom:1.5rem">
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:1rem">supply chain flow</div>
+          <div>
+            <div class="flow-step">
+              <span class="flow-num">01 farm</span>
+              <div><div class="flow-title">Milk Collection</div><div class="flow-text">Farmer records batch details on-chain: quantity, date, quality check result</div></div>
+            </div>
+            <div class="flow-step">
+              <span class="flow-num">02 process</span>
+              <div><div class="flow-title">Processing & Packaging</div><div class="flow-text">Processor confirms receipt, adds pasteurization data, updates contract state</div></div>
+            </div>
+            <div class="flow-step">
+              <span class="flow-num">03 distribute</span>
+              <div><div class="flow-title">Logistics Handoff</div><div class="flow-text">Distributor records cold-chain status and delivery timestamps on-chain</div></div>
+            </div>
+            <div class="flow-step">
+              <span class="flow-num">04 verify</span>
+              <div><div class="flow-title">Consumer Verification</div><div class="flow-text">React frontend queries the contract — anyone can verify the full chain of custody</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-stack" style="margin-bottom:1.25rem">
+          <span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">ethers.js</span>
+          <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span>
+        </div>
+        <a href="https://github.com/Ajiteshk07/blockchain_frontend" target="_blank" class="btn btn-fill" style="font-size:11px;padding:9px 20px;background:var(--accent5)">github →</a>
+      </div>
+      <div class="metric-grid">
+        <div class="metric"><span class="metric-val" style="color:var(--accent5)">4</span><span class="metric-lbl">supply stages</span></div>
+        <div class="metric"><span class="metric-val" style="color:var(--accent5)">Solidity</span><span class="metric-lbl">smart contract</span></div>
+        <div class="metric"><span class="metric-val" style="color:var(--accent5)">React</span><span class="metric-lbl">frontend</span></div>
+      </div>
+    </div>
+
+    <div class="section-label fade-4">// all blockchain projects</div>
+    <div class="projects-grid fade-4">
+      <div class="project-card" style="border-color:rgba(55,138,221,.2)">
+        <div class="card-header"><div class="card-icon">🥛</div><span class="pill pill-bc" style="font-size:10px;padding:3px 10px;">Blockchain</span></div>
+        <div class="card-title">Milk Traceability System</div>
+        <div class="card-desc">Full-stack dApp with Solidity smart contracts tracking milk supply chain on-chain. Hardhat for testing + React frontend with ethers.js for consumer verification.</div>
+        <div class="card-stack"><span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">React</span><span class="tag">ethers.js</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/blockchain_frontend" target="_blank">github →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Ajitesh K</span>
+  <div style="display:flex;gap:1.5rem"><a href="https://github.com/Ajiteshk07" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+</footer>
+</body>
+</html>

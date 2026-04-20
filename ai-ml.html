@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>AI / ML — Ajitesh K</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.domain-hero{background:linear-gradient(135deg,rgba(29,158,117,.05) 0%,rgba(127,119,221,.04) 60%,transparent 100%);border-bottom:.5px solid var(--border)}
+.model-table{width:100%;font-family:var(--mono);font-size:12px;border-collapse:collapse;margin-bottom:2rem}
+.model-table th{text-align:left;color:var(--muted);font-weight:400;letter-spacing:.08em;padding:8px 12px;border-bottom:.5px solid var(--border);font-size:10px;text-transform:uppercase}
+.model-table td{padding:10px 12px;border-bottom:.5px solid var(--border);color:var(--text)}
+.model-table tr:last-child td{border-bottom:none}
+.model-table .best{color:var(--accent2);font-weight:500}
+.arch-block{background:var(--surface);border:.5px solid var(--border);border-radius:12px;padding:1.25rem;margin-bottom:1rem}
+.arch-label{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:.5rem}
+.arch-val{font-size:14px;font-weight:600}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">{ ajitesh.k }</a>
+  <ul class="nav-links">
+    <li><a href="index.html">home</a></li>
+    <li><a href="about.html">about</a></li>
+    <li><a href="projects.html">projects</a></li>
+    <li><a href="ai-ml.html" class="active">ai / ml</a></li>
+    <li><a href="backend.html">backend</a></li>
+    <li><a href="gamedev.html">game dev</a></li>
+    <li><a href="blockchain.html">blockchain</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+</nav>
+
+<div class="page domain-hero">
+  <div class="page-header fade-1">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:1rem">
+      <span style="font-size:2rem">🧠</span>
+      <span class="pill pill-ml">AI / Machine Learning</span>
+    </div>
+    <h1>Intelligence, <span style="color:var(--accent2)">engineered.</span></h1>
+    <p>Deep learning models, computer vision, and real-time inference — from satellite imagery analysis to gesture-controlled interfaces.</p>
+  </div>
+</div>
+
+<div class="page">
+  <div class="main">
+
+    <div class="section-label fade-2">// stack</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:3rem" class="fade-2">
+      <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span>
+      <span class="tag">scikit-learn</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span>
+      <span class="tag">NumPy</span><span class="tag">pandas</span><span class="tag">Matplotlib</span>
+      <span class="tag">U-Net</span><span class="tag">ASPP</span><span class="tag">CNN</span><span class="tag">SVM</span><span class="tag">Transformers</span>
+    </div>
+
+    <!-- CAPSTONE FEATURED -->
+    <div class="section-label fade-3">// flagship project</div>
+    <div class="highlight-card fade-3" style="border:.5px solid rgba(29,158,117,.3)">
+      <div>
+        <span class="highlight-tag" style="color:var(--accent2);background:rgba(29,158,117,.1);border:.5px solid rgba(29,158,117,.25)">capstone project</span>
+        <div class="highlight-title">🛰️ Satellite Disaster Change Detection</div>
+        <div class="highlight-desc" style="margin-bottom:1.5rem">
+          Deep learning pipeline for detecting disaster damage in satellite imagery by comparing pre- and post-event image pairs.
+          Built a custom U-Net architecture with ASPP bottleneck (dilation rates 6, 12, 18) and dual-attention mechanisms
+          for precise pixel-level change segmentation. Benchmarked multiple architectures including CNN+SVM, Vanilla U-Net,
+          and Vision Transformers. The final model handles 256×256 image pairs and achieves state-of-the-art accuracy for
+          flood, earthquake, and urban damage scenarios.
+        </div>
+        <div style="margin-bottom:1.25rem">
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:.75rem">model comparison</div>
+          <table class="model-table">
+            <thead><tr><th>model</th><th>accuracy</th><th>false alarms</th></tr></thead>
+            <tbody>
+              <tr><td>Vanilla U-Net</td><td>91.2%</td><td>1.8%</td></tr>
+              <tr><td>CNN + SVM</td><td>88.4%</td><td>2.3%</td></tr>
+              <tr><td>U-Net + ASPP</td><td>94.1%</td><td>0.9%</td></tr>
+              <tr><td class="best">U-Net + ASPP + Attention ✓</td><td class="best">96.49%</td><td class="best">0.17%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-stack" style="margin-bottom:1.25rem">
+          <span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">U-Net</span>
+          <span class="tag">ASPP</span><span class="tag">OpenCV</span><span class="tag">scikit-learn</span><span class="tag">SURF</span>
+        </div>
+        <div style="display:flex;gap:12px">
+          <a href="https://github.com/Ajiteshk07/capstone" target="_blank" class="btn btn-fill" style="font-size:11px;padding:9px 20px;background:var(--accent2)">github →</a>
+        </div>
+      </div>
+      <div class="metric-grid">
+        <div class="metric"><span class="metric-val" style="color:var(--accent2)">96.49%</span><span class="metric-lbl">accuracy</span></div>
+        <div class="metric"><span class="metric-val" style="color:var(--accent2)">0.17%</span><span class="metric-lbl">false alarms</span></div>
+        <div class="metric"><span class="metric-val" style="color:var(--accent2)">5</span><span class="metric-lbl">architectures tested</span></div>
+      </div>
+    </div>
+
+    <!-- GESTURE CONTROL -->
+    <div class="section-label fade-4">// all ai / ml projects</div>
+    <div class="projects-grid fade-4">
+
+      <div class="project-card" style="border-color:rgba(127,119,221,.2)">
+        <div class="card-header"><div class="card-icon">✋</div><span class="pill pill-ai" style="font-size:10px;padding:3px 10px;">AI</span></div>
+        <div class="card-title">Gesture Control PC</div>
+        <div class="card-desc">
+          Hands-free PC control via real-time hand gesture recognition from webcam.
+          Captures custom hand gesture data using MediaPipe landmarks, trains a classifier,
+          and runs live detection to trigger system actions — no special hardware needed.
+          Modules: data collection, model training, real-time inference.
+        </div>
+        <div class="card-stack">
+          <span class="tag">Python</span><span class="tag">MediaPipe</span>
+          <span class="tag">OpenCV</span><span class="tag">scikit-learn</span>
+        </div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/gesture-control-pc" target="_blank">github →</a>
+        </div>
+      </div>
+
+      <div class="project-card" style="border-color:rgba(29,158,117,.2)">
+        <div class="card-header"><div class="card-icon">🛰️</div><span class="pill pill-ml" style="font-size:10px;padding:3px 10px;">ML</span></div>
+        <div class="card-title">Satellite Disaster Change Detection</div>
+        <div class="card-desc">Full capstone project — disaster damage detection from multi-temporal satellite image pairs. Custom U-Net ASPP with attention. Flask web app for live inference included.</div>
+        <div class="card-stack"><span class="tag">TensorFlow</span><span class="tag">Flask</span><span class="tag">U-Net</span><span class="tag">ASPP</span></div>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/Ajiteshk07/capstone" target="_blank">github →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Ajitesh K</span>
+  <div style="display:flex;gap:1.5rem"><a href="https://github.com/Ajiteshk07" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+</footer>
+</body>
+</html>
